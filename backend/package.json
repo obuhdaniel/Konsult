@@ -1,0 +1,55 @@
+{
+  "name": "novus-backend",
+  "version": "1.0.0",
+  "description": "Backend API for NOVUS Consultation Booking System with Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "create-db": "node scripts/createDatabase.js",
+    "init-db": "node scripts/initDb.js",
+    "setup-db": "npm run create-db && npm run init-db",
+    "create-admin": "node scripts/createAdmin.js",
+    "setup": "npm run setup-db && npm run create-admin",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "booking",
+    "consultation",
+    "api",
+    "nodejs",
+    "express",
+    "postgresql",
+    "admin-dashboard"
+  ],
+  "author": "NOVUS Team",
+  "license": "MIT",
+  "dependencies": {
+    "@getbrevo/brevo": "^3.0.1",
+    "axios": "^1.13.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.11",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/novus-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/novus-backend/issues"
+  },
+  "homepage": "https://github.com/yourusername/novus-backend#readme"
+}
